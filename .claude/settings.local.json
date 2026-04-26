@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.temporal.io)",
+      "WebFetch(domain:learn.temporal.io)",
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(chmod +x /Users/avinash/workspace/temporal/scripts/demo.sh2)"
+    ]
+  }
+}

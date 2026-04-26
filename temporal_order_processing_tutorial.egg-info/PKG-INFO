@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: temporal-order-processing-tutorial
+Version: 0.1.0
+Summary: Introductory Temporal tutorial: Order Processing Pipeline
+Requires-Python: >=3.10
+Requires-Dist: temporalio<2.0.0,>=1.7.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.21; extra == "dev"
